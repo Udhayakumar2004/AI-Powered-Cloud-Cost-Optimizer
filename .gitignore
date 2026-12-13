@@ -1,0 +1,9 @@
+
+venv/
+__pycache__/
+*.pyc
+.env
+.aws/
+*.log
+.pytest_cache/
+data/aws_costs.csv
